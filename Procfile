@@ -1,1 +1,1 @@
-web: sh steup.sh && streamlit run app.py
+web: python app.py
